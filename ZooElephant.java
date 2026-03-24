@@ -1,0 +1,14 @@
+public class ZooElephant extends ZooMammal {
+    public ZooElephant(String name, int age, boolean hasFur) {
+        super(name, age, hasFur);
+    }
+
+    @Override
+    public void makeSound() {
+        System.out.println(name + " says: Pawoooh!");
+    }
+
+    public void sprayWater() {
+        System.out.println(name + " is spraying water with its trunk!");
+    }
+}
